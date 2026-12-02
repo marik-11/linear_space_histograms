@@ -12,7 +12,7 @@ The paper studies the number of distinct multiplicity histograms of finite linea
 \log b(n)=\frac12\sqrt n\log n+\Theta(\sqrt n)
 ```
 
-where \(b(n)\) denotes the number of such histograms.
+where `b(n)` denotes the number of such histograms.
 
 The paper also provides explicit bounds for the second-order term, proves that the generating function of \(b(n)\) is not D-finite, and derives a recurrence for the exact computation of the sequence.
 
